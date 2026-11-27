@@ -1,6 +1,7 @@
 # no style, please!
 
 A (nearly) no-CSS, fast, minimalist [Zola](https://www.getzola.org/) theme.
+This version needs Zola 0.23 or later (Tera 2 templates).
 Ported from from [riggraz](https://riggraz.dev/)'s [no style, please! Jekyll theme](https://riggraz.dev/no-style-please/), and you can find the demo [here](https://atgumx.gitlab.io/no-style-please/)
 
 ![screenshot](./screenshot.png)
@@ -86,24 +87,24 @@ add_toc = true
 - `image` variable can be used in pages to add an image to HTML `<meta>` tags
 - Same for `logo` in main config, except this one is also used as the site icon
 
-### Horizontal rule shortcode `hr()`
+### Horizontal rule component `hr`
 
 Adds the option to insert text in the thematic break
 
 ```html
-{{ hr(data_content="footnotes") }}
+{{ <hr data_content="footnotes" /> }}
 ```
 
 is rendered
 
 ![thematic break screenshot](./hr_footnotes.png)
 
-### Invertable image `iimg()`
+### Invertable image component `iimg`
 
 Images are not inverted in darkmode by default. To add an invertable image use the following
 
 ```html
-{{ iimg(src="logo.png", alt="alt text") }}
+{{ <iimg src="logo.png" alt="alt text" /> }}
 ```
 
 In light mode

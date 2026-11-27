@@ -38,7 +38,7 @@ The following is a blockquote:
 
 Mauris viverra dictum ultricies[^3]. Vestibulum quis ipsum euismod, facilisis metus sed, varius ipsum. Donec scelerisque lacus libero, eu dignissim sem venenatis at. Etiam id nisl ut lorem gravida euismod. **You can put some text inside the horizontal rule like so.**
 
-{{ hr(data_content="hr with text") }}
+{{ <hr data_content="hr with text" /> }}
 
 Mauris viverra dictum ultricies. Vestibulum quis ipsum euismod, facilisis metus sed, varius ipsum. Donec scelerisque lacus libero, eu dignissim sem venenatis at. Etiam id nisl ut lorem gravida euismod. **Or you can just have an clean horizontal rule.**
 
@@ -69,11 +69,11 @@ Now a table:
 
 ## Images
 
-{{ iimg(src="https://raw.githubusercontent.com/riggraz/no-style-please/master/logo.png", alt="theme logo") }}
+{{ <iimg src="https://raw.githubusercontent.com/riggraz/no-style-please/master/logo.png" alt="theme logo" /> }}
 
 Logo of *no style, please!* theme[^4]
 
-{{ hr(data_content="footnotes") }}
+{{ <hr data_content="footnotes" /> }}
 
 [^1]: this is a footnote. It should highlight if you click on the corresponding superscript number.
 
